@@ -344,6 +344,7 @@ games
 - [Multi-Builder](https://github.com/DRok17/Multi-Builder) - LiveArea bubble creation and editing tool for PC
 - [FAQ to Vita Manual Converter](https://github.com/RawBOT/faq-to-vita-manual) - Converts HTML to bubble manual
 - [FakeName-Changer](https://github.com/Eywa186/FakeName-Changer-For-PSVita) - Renames LiveArea bubble titles without touching PARAM.SFO
+- [CoverFlow Vita](https://github.com/Swaggheavyy/CoverFlowVita) - Cover flow launcher with real 3D cases for Vita, PSP, PS1 and retro games, RetroArch support, plugin and emulator downloads, file manager (free, closed source)
 
 ## 🎞️ Media
 ### 🖼️ Image
